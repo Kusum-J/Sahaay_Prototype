@@ -1,0 +1,19 @@
+{
+  "intent": "finance_help",
+  "steps_basic": [
+    "To open a bank account: carry Aadhaar and address proof.",
+    "Visit the nearest bank branch.",
+    "Ask bank staff for help filling out the account opening form.",
+    "For loan information, ask about interest rate and EMI details."
+  ],
+  "steps_intermediate": [
+    "Complete KYC verification to open a bank account.",
+    "To calculate EMI, use loan amount, interest rate, and tenure.",
+    "Basic financial services are also available at Common Service Centres (CSC)."
+  ],
+  "steps_advanced": [
+    "Compare interest rate, processing fee, and repayment tenure before taking a loan.",
+    "Check eligibility for schemes like PMJDY, PM-Kisan, and DBT transfers.",
+    "Maintain photocopies of important financial documents for future use."
+  ]
+}

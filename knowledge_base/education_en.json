@@ -1,0 +1,19 @@
+{
+  "intent": "education_help",
+  "steps_basic": [
+    "Prepare all required documents for scholarship application (Aadhaar, marksheet, bank details).",
+    "Submit the application online or through your school/college office.",
+    "Keep photocopies of all documents ready.",
+    "Submit the form before the deadline."
+  ],
+  "steps_intermediate": [
+    "Check eligibility conditions such as income limit, marks, and category.",
+    "Fill the application form accurately and ensure uploaded documents are clear.",
+    "Regularly check application status on scholarship portals."
+  ],
+  "steps_advanced": [
+    "Compare schemes across NSP, SSP, Vidyasiri and choose the best fit.",
+    "Collect certificates from your institution (bonafide, fee receipt) and upload correctly.",
+    "If your application is rejected, identify the issue, correct it, and reapply."
+  ]
+}

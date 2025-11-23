@@ -1,0 +1,19 @@
+{
+  "intent": "disaster_safety",
+  "steps_basic": [
+    "Move to higher ground immediately.",
+    "Turn off the electricity supply.",
+    "Keep clean drinking water with you.",
+    "Carry essential medicines and important documents."
+  ],
+  "steps_intermediate": [
+    "Follow instructions issued by local authorities.",
+    "Move to the nearest relief center if an alert is issued.",
+    "Ensure children and elderly are safely evacuated."
+  ],
+  "steps_advanced": [
+    "Activate your personal emergency plan and communicate with family members.",
+    "Secure valuables in waterproof bags and maintain emergency contact numbers.",
+    "Coordinate with local volunteers for additional support if required."
+  ]
+}
